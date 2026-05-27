@@ -1,1 +1,1 @@
-** Regression test for e-booking application **
+** Selenium Regression Test : e-booking application **
