@@ -1,1 +1,1 @@
-Brève description du projet : application web permettant de gérer des rendez-vous.
+** Regression test for ebooking application **
