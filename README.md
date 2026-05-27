@@ -1,1 +1,1 @@
-Brève description du projet : application web permettant de gérer des rendez-vous (ou autre selon ton cas).
+Brève description du projet : application web permettant de gérer des rendez-vous.
