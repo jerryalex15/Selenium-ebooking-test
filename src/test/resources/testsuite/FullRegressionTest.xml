@@ -1,0 +1,112 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Full Regression Suite" verbose="1">
+    <!--
+    <test name="Positive Login Tests">
+        <parameter name="browser" value="firefox"/>
+        <classes>
+            <class name="com.testautomation.test.login.LoginTest">
+                <methods>
+                    <include name="loginSuccessfulTest"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <test name="Login Fail With Empty Password">
+        <parameter name="browser" value="firefox"/>
+        <parameter name="addressMail" value="test@gmail.com"/>
+        <parameter name="password" value=""/>
+        <classes>
+            <class name="com.testautomation.test.login.LoginTest">
+                <methods>
+                    <include name="logWithEmptyFieldTest"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <test name="Login Fail With Empty Address Email">
+        <parameter name="browser" value="firefox"/>
+        <parameter name="addressMail" value=""/>
+        <parameter name="password" value="12345678"/>
+        <classes>
+            <class name="com.testautomation.test.login.LoginTest">
+                <methods>
+                    <include name="logWithEmptyFieldTest"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <test name="Login Fail With Wrong Credentials">
+        <parameter name="browser" value="firefox"/>
+        <parameter name="addressMail" value="jerry@gmail.com"/>
+        <parameter name="password" value="azertyyu"/>
+        <parameter name="expectedErrorMessage" value="Email ou mot de passe incorrect."/>
+        <classes>
+            <class name="com.testautomation.test.login.LoginTest">
+                <methods>
+                    <include name="loginFailWithWrongCredentialsTest"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    -->
+
+    <!-- il faut changer à chaque fois l'adresse email -->
+    <!--
+    <test name="Client Register Test successful">
+        <parameter name="browser" value="firefox"/>
+        <parameter name="profil" value="client"/>
+        <parameter name="firstname" value="mario"/>
+        <parameter name="lastname" value="luigi"/>
+        <parameter name="email" value="luigi.mario@ebooking.fr"/>
+        <parameter name="password" value="12345678"/>
+        <parameter name="expectedMessage" value="Compte Client créé avec succès ! Connectez-vous."/>
+        <classes>
+            <class name="com.testautomation.test.register.RegisterTest">
+                <methods>
+                    <include name="registerSuccessfulTest"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    -->
+
+    <!-- il faut changer à chaque fois l'adresse email -->
+    <!--
+    <test name="Pro Register Test successful">
+        <parameter name="browser" value="firefox"/>
+        <parameter name="profil" value="pro"/>
+        <parameter name="firstname" value="Adam"/>
+        <parameter name="lastname" value="Eva"/>
+        <parameter name="email" value="adam.eva@ebooking.fr"/>
+        <parameter name="password" value="12345678"/>
+        <parameter name="expectedMessage" value="Compte Professionnel créé avec succès ! Connectez-vous."/>
+        <classes>
+            <class name="com.testautomation.test.register.RegisterTest">
+                <methods>
+                    <include name="registerSuccessfulTest"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    -->
+
+    <test name="Make Appointment Successful">
+        <parameter name="browser" value="firefox"/>
+        <parameter name="addressMail" value="nandraina.razafindraibe@gmail.com"/>
+        <parameter name="password" value="12345678"/>
+        <parameter name="expectedRdvDate" value="28/05/2026"/> <!-- à changer en fonction de disponibilité de prestataire -->
+        <parameter name="date" value="2026-05-28"/> <!-- à changer en fonction de disponibilité de prestataire -->
+        <parameter name="expectedSuccessMessage" value="Rendez-vous confirmé !"/>
+        <classes>
+            <class name="com.testautomation.test.appointment.TakeAppointmentTest">
+                <methods>
+                    <include name="takeAppointmentSuccessTest"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
