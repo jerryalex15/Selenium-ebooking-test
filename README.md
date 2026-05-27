@@ -1,1 +1,1 @@
-** Regression test for ebooking application **
+** Regression test for e-booking application **
