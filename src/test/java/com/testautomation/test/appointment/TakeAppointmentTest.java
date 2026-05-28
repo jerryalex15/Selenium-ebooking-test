@@ -7,9 +7,6 @@ import org.testng.Assert;
 import org.testng.annotations.Parameters;
 import org.testng.annotations.Test;
 
-import java.time.LocalDate;
-import java.time.format.DateTimeFormatter;
-
 public class TakeAppointmentTest extends BaseTest {
 
     @Test
@@ -23,7 +20,6 @@ public class TakeAppointmentTest extends BaseTest {
         clientDashboardPage.makeAnAppointment(date);
         Assert.assertEquals(clientDashboardPage.getAppointmentSuccessMessage(), expectedSuccessMessage);
         clientDashboardPage.clickAppointmentLink();
-
         Assert.assertTrue(clientDashboardPage.isNewAppointmentWithPendingStatusDisplayed(
                 expectedRdvDate,
                 "Plombier",

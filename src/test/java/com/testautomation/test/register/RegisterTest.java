@@ -10,12 +10,19 @@ import org.testng.annotations.Optional;
 import org.testng.annotations.Parameters;
 import org.testng.annotations.Test;
 
+import java.util.Random;
+
 public class RegisterTest extends BaseTest {
 
     @Test
     @Parameters({"profil", "firstname", "lastname", "email", "password", "expectedMessage"})
     public void registerSuccessfulTest(@Optional("client") String profil,
                                        String firstname, String lastname, String email, String password, String expectedMessage){
+        // Générer un nombre aléatoire de 6 chiffres
+        int randomNumber = 100000 + new Random().nextInt(900000);
+        // Ajouter le random dans l'email
+        String uniqueEmail = email.replace("@", randomNumber + "@");
+
         LoginPage loginPage = new LoginPage(driver);
         loginPage.visit();
 
@@ -31,7 +38,7 @@ public class RegisterTest extends BaseTest {
         }
 
         registerPage.load();
-        LoginPage newLoginPage = registerPage.executeRegister(firstname, lastname, email, password, password);
+        LoginPage newLoginPage = registerPage.executeRegister(firstname, lastname, uniqueEmail, password, password);
         newLoginPage.load();
         Assert.assertEquals(registerPage.getSuccessMessage(), expectedMessage);
         Assert.assertEquals(newLoginPage.getCurrentUrl(), "http://localhost:4200/login");

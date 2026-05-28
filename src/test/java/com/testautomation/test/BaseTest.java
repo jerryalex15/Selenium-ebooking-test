@@ -36,8 +36,10 @@ public class BaseTest {
 
     @AfterMethod(alwaysRun = true)
     protected void tearDown() {
-        driver.quit();
-        logger.info("Browser is closing");
+        if (driver != null) {
+            driver.quit();
+            logger.info("Browser is closing");
+        }
     }
 
 }

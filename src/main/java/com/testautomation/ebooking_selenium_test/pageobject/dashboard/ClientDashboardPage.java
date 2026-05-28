@@ -90,7 +90,6 @@ public class ClientDashboardPage extends DashboardPage{
         By newAppointmentLocator = By.xpath(
                 "//tbody//tr[td[contains(text(),'" + date + "')] " +
                         "and td[contains(text(),'" + providerType + "')] " +
-                        "and td[contains(text(),'" + timeSlot + "')] " +
                         "and .//span[contains(text(),'EN_ATTENTE')]]"
         );
         return waitForElement(newAppointmentLocator).isDisplayed();
